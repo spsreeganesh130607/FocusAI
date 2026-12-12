@@ -1,4 +1,4 @@
-"""Non-modal FocusAI reminders and activity classification prompts."""
+"""Non-modal FocusAI reminders and activity classification prompts.""" 
 
 from functools import partial
 
