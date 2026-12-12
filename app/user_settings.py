@@ -1,4 +1,4 @@
-"""Validated, local preferences and user activity classifications."""
+"""Validated, local preferences and user activity classifications.""" 
 
 import json
 import os
