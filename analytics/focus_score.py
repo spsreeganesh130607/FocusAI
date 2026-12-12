@@ -1,4 +1,4 @@
-from database.activity_db import get_activities
+from database.activity_db import get_activities 
 
 
 def calculate_focus_score():
