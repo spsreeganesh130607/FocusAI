@@ -1,5 +1,5 @@
 """A local set of original study encouragement messages."""
-
+ 
 import random
 from collections import deque
 
