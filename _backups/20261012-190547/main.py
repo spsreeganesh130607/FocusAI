@@ -6,7 +6,7 @@ from functools import partial
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
-from PySide6.QtCore import QDate, QEasingCurve, QPropertyAnimation, Qt, QSettings, QTimer
+from PySide6.QtCore import QDate, QEasingCurve, QPropertyAnimation, Qt, QSettings, QTimer 
 from PySide6.QtWidgets import (
     QApplication,
     QMainWindow,
