@@ -1,4 +1,4 @@
-import sqlite3
+import sqlite3 
 
 
 DATABASE_PATH = "database/focusai.db"
