@@ -5,7 +5,7 @@ Run from the FocusAI project root with:
 
 Browser URLs are read from Chromium DevTools endpoints when the browser was
 started with a remote-debugging port. If no endpoint is available, the monitor
-still classifies recognizable sites from the foreground window title.
+still classifies recognizable sites from the foreground window title. 
 """
 
 import json
