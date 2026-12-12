@@ -28,4 +28,4 @@ From the project root, start the application with:
 
 ```powershell
 .\venv\Scripts\python.exe .\main.py
-```
+``` 
