@@ -69,4 +69,4 @@ application or other browsers. A hosted browser app cannot monitor other desktop
 applications; use the Windows app for foreground-application activity tracking.
 
 The site is deployed from `main` to GitHub Pages by the workflow in
-`.github/workflows/deploy.yml`.
+`.github/workflows/deploy.yml`. 
