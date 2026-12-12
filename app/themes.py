@@ -1,6 +1,6 @@
 """Shared FocusAI theme palettes and Qt stylesheet generation."""
 
-from pathlib import Path
+from pathlib import Path 
 
 PALETTES = {
     "Arctic Light": {
