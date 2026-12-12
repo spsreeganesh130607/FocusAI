@@ -1,4 +1,4 @@
-"""FocusAI foreground activity monitor.
+"""FocusAI foreground activity monitor. 
 
 Run from the FocusAI project root with:
     python -m screen.focus_monitor
